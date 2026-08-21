@@ -27,10 +27,6 @@ html, body {
 
 /*scrollbar v2*/
 
-*, *::before, *::after {
-box-sizing: border-box;
-} /* rule of thumb. La verdad no sé que hace pero la mayoría de códigos out there lo tienen*/
-
 ::-webkit-scrollbar {
 width: 16px
 }
